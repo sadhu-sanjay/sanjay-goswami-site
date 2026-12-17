@@ -1,18 +1,15 @@
 ---
 const { sideBarActiveItemID } = Astro.props;
-const activeClass = "bg-base-300"; // For primary color replace with `active` class
+const activeClass = "nav-current";
 ---
 
-<ul class="menu grow shrink menu-md overflow-y-auto">
-    <li><a class="py-3 text-base" id="home" href="/">Home</a></li>
-    <!-- <li><a class="py-3 text-base" id="projects" href="/projects">Projects</a></li> -->
-    <!-- <li><a class="py-3 text-base" id="services" href="/services">Services</a></li> -->
-    <li><a class="py-3 text-base" id="store" href="/store">Store</a></li>
-    <li><a class="py-3 text-base" id="blog" href="/blog/">Blog</a></li>
-    <!-- <li><a class="py-3 text-base" id="cv" href="/cv">CV</a></li> -->
+<ul class="menu grow shrink menu-md overflow-y-auto px-0 gap-1">
+    <li><a class="py-3 text-sm" id="home" href="/">Overview</a></li>
+    <li><a class="py-3 text-sm" id="projects" href="/projects">Projects</a></li>
+    <li><a class="py-3 text-sm" id="blog" href="/blog/">Writing</a></li>
     <li>
         <a
-            class="py-3 text-base"
+            class="py-3 text-sm"
             href="mailto:contact.sanjaygoswami60@gmail.com"
             target="_blank"
             referrerpolicy="no-referrer-when-downgrade">Contact</a
