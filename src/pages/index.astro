@@ -1,68 +1,220 @@
 ---
+import { Image } from "astro:assets";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import HorizontalCard from "../components/HorizontalCard.astro";
-import { getCollection } from "astro:content";
-import createSlug from "../lib/createSlug";
-import BaseTabLayout from "../layouts/BaseTabLayout.astro";
 
-const posts = (await getCollection("blog")).sort(
-  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
-);
+import airmaps from "../assets/videos/airmaps.mp4";
+import airdome from "../assets/videos/airdome.mp4";
+import grainbin from "../assets/videos/grainbin.mp4";
+import meridian from "../assets/videos/meridian.mp4";
+import propertyElevation from "../assets/videos/propertyElevation.mp4";
+import methane from "../assets/images/project/methane.png";
+import sweden from "../assets/images/project/sweden.png";
+import dashboard from "../assets/images/project/proj3.png";
 
-const last_posts = posts.slice(0, 3);
+const projects = [
+  {
+    name: "Grain Bin AI",
+    category: "Geospatial · Computer vision",
+    description:
+      "Find grain storage sites across selected counties using satellite imagery, geospatial data, and a custom object-detection model.",
+    tags: ["Computer vision", "Google Earth Engine", "Next.js"],
+    video: grainbin,
+    url: "https://grain-bin-ai--shicane.us-central1.hosted.app",
+  },
+  {
+    name: "Meridian",
+    category: "Land intelligence · Full stack",
+    description:
+      "A land-discovery tool that brings together 12 data points and automated investment ratings to help people assess opportunities.",
+    tags: ["Next.js", "PostgreSQL", "ArcGIS"],
+    video: meridian,
+    url: "https://meridian--shicane.us-east4.hosted.app/",
+  },
+  {
+    name: "Property elevation mapping",
+    category: "Geospatial · Data integration",
+    description:
+      "Elevation data from government surveys aligned with a property survey to support architectural planning.",
+    tags: ["GIS", "Elevation data", "Mapping"],
+    video: propertyElevation,
+  },
+  {
+    name: "Airmaps",
+    category: "Maps · Data visualization",
+    description:
+      "A live map experience that turns Airtable records into a visual reference, refreshed with the latest data every day.",
+    tags: ["Google Maps", "Airtable", "JavaScript"],
+    video: airmaps,
+    url: "https://travel.lbd.ventures",
+  },
+  {
+    name: "Airdome",
+    category: "3D · Mapping",
+    description:
+      "Place and scale 3D building models directly in Google Maps to explore how they fit into the real world.",
+    tags: ["3D", "Google Maps", "Web"],
+    video: airdome,
+    url: "https://airdome.web.app/",
+  },
+  {
+    name: "Methane risk assessment",
+    category: "Geospatial · Data visualization",
+    description:
+      "A map-based tool for exploring methane wells across the United States and understanding their associated risk.",
+    tags: ["Mapping", "Data visualization"],
+    image: methane,
+    url: "https://methane-risk-mapping.web.app/",
+  },
+  {
+    name: "Sweden dog parks",
+    category: "Maps · Search",
+    description:
+      "Explore dog parks across a region of Sweden, or search a location on the map to find nearby parks.",
+    tags: ["Maps", "Search", "Web"],
+    image: sweden,
+    url: "https://sweden-dog-parks.web.app",
+  },
+  {
+    name: "Itne business dashboard",
+    category: "Product · Dashboard",
+    description:
+      "A full-stack SaaS dashboard covering the workflow from creating and submitting listings to review and approval.",
+    tags: ["Full stack", "Dashboard", "SaaS"],
+    image: dashboard,
+    url: "https://dynamic-table-xi.vercel.app/",
+  },
+];
 ---
 
-<BaseLayout sideBarActiveItemID="home">
+<BaseLayout includeSidebar={false}>
+  <div class="showcase" id="top">
+    <header class="showcase-header">
+      <a class="wordmark" href="#top">Sanjay Goswami<span>.</span></a>
+      <nav aria-label="Page navigation">
+        <a href="#work">Selected work</a>
+        <a href="#about">About</a>
+        <a class="header-contact" href="mailto:contact.sanjaygoswami60@gmail.com">
+          Get in touch <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </header>
 
-  <div class="pb-12 mt-5">
-    <div class="text-xl py-1">Hello there 👋</div>
-    <div class="text-5xl font-bold">I'm Sanjay Goswami</div>
-    <div class="text-3xl py-3 font-bold">Sr. Software Engineer</div>
-    <div class="py-2">
-      <text class="text-lg">
-        Over the last 8 years I have build or oversaw the developement of around
-        50 enterprice level Software Projects . for mobile, web and IOT
-        platforms using technologies like html, css, python, javascript, swift,
-        kotlin, mysql, GCP, AWS. etc.
-      </text>
+    <div>
+      <section class="showcase-intro" aria-labelledby="intro-title">
+        <div class="intro-text">
+          <p class="eyebrow"><span class="blue-mark"></span> Senior software engineer</p>
+          <h1 id="intro-title">I make complex ideas <span>work in the real world.</span></h1>
+          <p class="intro-summary">
+            I’m Sanjay—an engineer who takes products from first conversation
+            to thoughtful, dependable software. Over 8 years, I’ve built and
+            guided around 50 projects across web, mobile, and IoT.
+          </p>
+          <a class="intro-link" href="#work">See selected work <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="portrait-frame">
+          <img src="/profile.jpg" alt="Sanjay Goswami" />
+          <span class="portrait-caption">Engineer · Builder · Problem solver</span>
+        </div>
+      </section>
+
+      <section class="work-section" id="work" aria-labelledby="work-title">
+        <div class="work-heading">
+          <div>
+            <p class="eyebrow">A selection of things I’ve built</p>
+            <h2 id="work-title">Selected work<span class="blue-mark">.</span></h2>
+          </div>
+          <p>Different challenges. The same care for getting the details right.</p>
+        </div>
+
+        <div class="project-grid">
+          {projects.map((project, index) => (
+            <article class="project-card">
+              <div class="project-media">
+                <span class="project-index">{String(index + 1).padStart(2, "0")}</span>
+                {project.video ? (
+                  <video muted playsinline preload="metadata" aria-label={`${project.name} project preview`}>
+                    <source src={project.video} type="video/mp4" />
+                  </video>
+                ) : (
+                  <Image src={project.image} alt={`${project.name} project preview`} loading="lazy" />
+                )}
+              </div>
+              <div class="project-details">
+                <p class="project-category">{project.category}</p>
+                <h3>{project.name}</h3>
+                <p class="project-description">{project.description}</p>
+                <div class="project-footer">
+                  <div class="project-tags">
+                    {project.tags.map((tag) => <span>{tag}</span>)}
+                  </div>
+                  {project.url && (
+                    <a href={project.url} target="_blank" rel="noreferrer" aria-label={`Visit ${project.name}`}>
+                      ↗
+                    </a>
+                  )}
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section class="about-section" id="about" aria-labelledby="about-title">
+        <p class="eyebrow">A little about how I work</p>
+        <div class="about-content">
+          <h2 id="about-title">Clear thinking.<br />Careful execution.</h2>
+          <div>
+            <p>
+              I listen first, make the plan clear, and keep communication
+              honest as the work moves forward. You’ll know what’s happening,
+              what needs a decision, and what comes next. I care about building
+              the right thing—and making sure it’s dependable for the people
+              who use it.
+            </p>
+            <p class="skills-line">Web · Mobile · IoT · Maps · JavaScript · Python · Swift · Kotlin · Cloud</p>
+            <a class="intro-link" href="mailto:contact.sanjaygoswami60@gmail.com">
+              Have a project in mind? <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
     </div>
 
-    <div class="mt-8">
-      <a
-        class="btn btn-outline"
-        href="https://twitter.com/sanjaygoswami60"
-        target="_blank"
-      >
-        Let's connect!</a
-      >
-
-      <!-- <a
-        href="https://github.com/manuelernestog/astrofy"
-        target="_blank"
-        class="btn btn-outline ml-5"
-      >
-        Set up a meeting
-      </a> -->
-
-    </div>
+    <footer class="showcase-footer">
+      <span>Sanjay Goswami · Senior Software Engineer</span>
+      <a href="#top">Back to top ↑</a>
+    </footer>
   </div>
-
-  <BaseTabLayout mdColCount={3} lgColCount={4} />
-
-  <!-- 
-  {
-    last_posts.map((post) => (
-      <>
-        <HorizontalCard
-          title={post.data.title}
-          img={post.data.heroImage}
-          desc={post.data.description}
-          url={"/blog/" + createSlug(post.data.title, post.slug)}
-          target="_self"
-          badge={post.data.badge}
-        />
-        <div class="divider my-0" />
-      </>
-    ))
-  } -->
 </BaseLayout>
+
+<script>
+  const projectCards = document.querySelectorAll<HTMLElement>(".project-card");
+  const canHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  projectCards.forEach((card) => {
+    const video = card.querySelector("video");
+    if (!video) return;
+
+    const playPreview = () => {
+      if (prefersReducedMotion) return;
+      video.currentTime = 0;
+      void video.play().catch((error: unknown) => {
+        console.error("Could not play project preview", error);
+      });
+    };
+
+    const stopPreview = () => {
+      video.pause();
+      video.currentTime = 0;
+    };
+
+    if (canHover) {
+      card.addEventListener("pointerenter", playPreview);
+      card.addEventListener("pointerleave", stopPreview);
+    }
+
+    card.addEventListener("focusin", playPreview);
+    card.addEventListener("focusout", stopPreview);
+  });
+</script>
