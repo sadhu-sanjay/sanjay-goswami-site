@@ -20,7 +20,7 @@ const {
     >
       <div class="card-body">
         {
-          img && (
+          img && !video && (
             <Image
               class="w-full rounded-lg aspect-video object-cover"
               format="webp"
@@ -37,6 +37,7 @@ const {
               autoplay
               muted
               loop
+              poster={img?.src}
             >
               <source src={video} type="video/mp4" />
             </video>
