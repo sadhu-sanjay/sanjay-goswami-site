@@ -1,92 +1,158 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import TimeLineElement from "../components/cv/TimeLine.astro";
 ---
 
 <BaseLayout title="Resume" sideBarActiveItemID="cv">
-  <div class="mb-5">
-    <div class="text-3xl w-full font-bold">Coming Soon</div>
-  </div>
+  <main class="cv-page mx-auto max-w-4xl">
+    <header class="flex flex-col md:flex-row md:items-start md:justify-between gap-5 mb-10">
+      <div>
+        <p class="text-sm font-semibold uppercase tracking-widest opacity-60 mb-3">Software engineer</p>
+        <h1 class="text-4xl md:text-5xl font-bold tracking-tight mb-3">Sanjay Goswami</h1>
+        <p class="text-lg opacity-75">Full-stack engineering · Geospatial applications · Data platforms</p>
+        <p class="text-sm opacity-65 mt-3">
+          10 years of software development experience ·
+          <a class="link" href="mailto:contact.sanjaygoswami60@gmail.com">contact.sanjaygoswami60@gmail.com</a>
+        </p>
+      </div>
+      <button id="print-cv" type="button" class="cv-print-action btn btn-primary shrink-0">Print / Save as PDF</button>
+    </header>
 
-  <!-- <div class="mb-10 text-justify">
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna
-    aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis
-    aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
-    cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-  </div>
+    <section class="mb-10">
+      <h2 class="text-2xl font-bold mb-3">Profile</h2>
+      <p class="leading-relaxed opacity-80">
+        Software engineer with 10 years of experience taking products from requirements through
+        implementation and delivery. Experienced in full-stack web development, interactive mapping,
+        geospatial data, database-backed applications, API integrations, and cross-platform products.
+        Comfortable working directly with clients, clarifying ambiguous requirements, and owning delivery.
+      </p>
+    </section>
 
-  <div class="mb-5">
-    <div class="text-3xl w-full font-bold">Education</div>
-  </div>
+    <section class="mb-10">
+      <h2 class="text-2xl font-bold mb-5">Selected experience</h2>
+      <div class="space-y-6">
+        <article>
+          <h3 class="text-lg font-semibold">Location intelligence &amp; mapping platforms</h3>
+          <p class="text-sm opacity-60 mb-2">Full-stack development · Google Maps · Airtable · React / Next.js</p>
+          <p class="leading-relaxed opacity-80">
+            Built a location-mapping application connecting Airtable records to Google Maps,
+            with tag-based filtering, data synchronization, and large-scale location visualization.
+          </p>
+        </article>
+        <article>
+          <h3 class="text-lg font-semibold">Land and parcel intelligence</h3>
+          <p class="text-sm opacity-60 mb-2">Independent geospatial project · Next.js · MapLibre · PostgreSQL / PostGIS · ArcGIS</p>
+          <p class="leading-relaxed opacity-80">
+            Developing a parcel-focused platform for searching land records, visualizing parcel and
+            zoning boundaries, and working with spatial datasets and vector tiles.
+          </p>
+        </article>
+        <article>
+          <h3 class="text-lg font-semibold">Parking operations dashboard — Bengaluru airport project</h3>
+          <p class="text-sm opacity-60 mb-2">Angular · Electron · Firebase · MySQL</p>
+          <p class="leading-relaxed opacity-80">
+            Worked on a desktop dashboard for airport parking operations, combining an Angular interface
+            with Electron, Firebase, and MySQL.
+          </p>
+        </article>
+        <article>
+          <h3 class="text-lg font-semibold">Security workforce marketplace</h3>
+          <p class="text-sm opacity-60 mb-2">Marketplace application · Firebase Cloud Messaging · MySQL · Python</p>
+          <p class="leading-relaxed opacity-80">
+            Developed marketplace functionality and notification workflows, including push messaging
+            and backend notification services.
+          </p>
+        </article>
+        <article>
+          <h3 class="text-lg font-semibold">iOS application development</h3>
+          <p class="text-sm opacity-60 mb-2">Version X · iOS</p>
+          <p class="leading-relaxed opacity-80">
+            Started in software development as a junior iOS developer and contributed to approximately
+            six iOS applications.
+          </p>
+        </article>
+      </div>
+    </section>
 
-  <div class="time-line-container grid gap-4 mb-10">
-    <TimeLineElement
-      title="Title Name"
-      subtitle="[start year] to [end year] at [Study Center Name], [City], [Country]"
-    />
-    <TimeLineElement
-      title="Title Name"
-      subtitle="[start year] to [end year] at [Study Center Name], [City], [Country]"
-    />
-  </div>
+    <section class="mb-10">
+      <h2 class="text-2xl font-bold mb-5">Technical skills</h2>
+      <div class="grid sm:grid-cols-2 gap-5">
+        <div>
+          <h3 class="font-semibold mb-2">Frontend &amp; application development</h3>
+          <p class="leading-relaxed opacity-75">TypeScript, JavaScript, React, Next.js, Astro, Angular, Swift, Kotlin, Electron</p>
+        </div>
+        <div>
+          <h3 class="font-semibold mb-2">Backend &amp; data</h3>
+          <p class="leading-relaxed opacity-75">Node.js, REST APIs, PostgreSQL, PostGIS, MySQL, Firebase, Python, data synchronization</p>
+        </div>
+        <div>
+          <h3 class="font-semibold mb-2">Geospatial &amp; visualization</h3>
+          <p class="leading-relaxed opacity-75">MapLibre GL, Google Maps, ArcGIS, GIS workflows, spatial queries, vector tiles</p>
+        </div>
+        <div>
+          <h3 class="font-semibold mb-2">Delivery</h3>
+          <p class="leading-relaxed opacity-75">Technical planning, debugging, integrations, performance optimization, client communication</p>
+        </div>
+      </div>
+    </section>
 
-  <div class="mb-5">
-    <div class="text-3xl w-full font-bold">Experience</div>
-  </div>
+    <section class="mb-10">
+      <h2 class="text-2xl font-bold mb-3">Selected projects</h2>
+      <p class="leading-relaxed opacity-80">
+        Grain Bin AI · Meridian · Property elevation mapping · Airmaps · Airdome ·
+        Methane risk assessment · Sweden dog parks · Itne business dashboard.
+      </p>
+      <p class="text-sm opacity-60 mt-3">
+        Project descriptions and live demonstrations are available at
+        <a class="link" href="https://sanjaygoswami.web.app" target="_blank" rel="noreferrer">sanjaygoswami.web.app</a>.
+      </p>
+    </section>
 
-  <div class="time-line-container mb-10">
-    <TimeLineElement
-      title="Job Title at Project or Company Name"
-      subtitle="From [Start Date] to [End Date] at [Company], [City], [Country]"
-    >
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.
-    </TimeLineElement>
-    <TimeLineElement
-      title="Job Title at Project or Company Name"
-      subtitle="From [Start Date] to [End Date] at [Company], [City], [Country]"
-    >
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.
-    </TimeLineElement>
-    <TimeLineElement
-      title="Job Title at Project or Company Name"
-      subtitle="From [Start Date] to [End Date] at [Company], [City], [Country]"
-    >
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.
-    </TimeLineElement>
-  </div>
-
-  <div class="mb-5">
-    <div class="text-3xl w-full font-bold">Certifications</div>
-  </div>
-
-  <ul class="list-disc mx-6 mb-10 grid gap-2">
-    <li>
-      <a href="#" target="_blank"> Certification Name (with link)</a>
-    </li>
-    <li>
-      <a href="#" target="_blank"> Certification Name (with link)</a>
-    </li>
-  </ul>
-
-  <div class="mb-5">
-    <div class="text-3xl w-full font-bold">Skills</div>
-  </div>
-
-  <ul class="list-disc md:columns-5 columns-2 mx-6">
-    <li>Skill Name</li>
-    <li>Skill Name</li>
-    <li>Skill Name</li>
-    <li>Skill Name</li>
-    <li>Skill Name</li>
-    <li>Skill Name</li>
-    <li>Skill Name</li>
-    <li>Skill Name</li>
-    <li>Skill Name</li>
-    <li>Skill Name</li>
-    <li>Skill Name</li>
-    <li>Skill Name</li>
-    <li>Skill Name</li>
-    <li>Skill Name</li>
-    <li>Skill Name</li>
-  </ul> -->
+    <footer class="border-t border-base-300 pt-5 text-sm opacity-65">
+      Available for freelance projects, remote contracts, and technical collaborations.
+    </footer>
+  </main>
 </BaseLayout>
+
+<script>
+  document.getElementById("print-cv")?.addEventListener("click", () => window.print());
+</script>
+
+<style is:global>
+  @page {
+    margin: 16mm;
+  }
+
+  @media print {
+    body {
+      background: #fff !important;
+      color: #111 !important;
+    }
+
+    .cv-print-action,
+    .drawer-side,
+    .navbar,
+    .sidebar {
+      display: none !important;
+    }
+
+    .drawer-content {
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+
+    .cv-page {
+      max-width: none !important;
+      padding: 0 !important;
+    }
+
+    .cv-page section,
+    .cv-page article {
+      break-inside: avoid;
+    }
+
+    a {
+      color: #111 !important;
+      text-decoration: none !important;
+    }
+  }
+</style>
