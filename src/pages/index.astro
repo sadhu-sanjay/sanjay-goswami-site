@@ -92,6 +92,8 @@ const projects = [
       <a class="wordmark" href="#top">Sanjay Goswami<span>.</span></a>
       <nav aria-label="Page navigation">
         <a href="#work">Selected work</a>
+        <a href="/services">Services</a>
+        <a href="/cv">Resume</a>
         <a href="#about">About</a>
         <a class="header-contact" href="mailto:contact.sanjaygoswami60@gmail.com">
           Get in touch <span aria-hidden="true">↗</span>
@@ -102,14 +104,17 @@ const projects = [
     <div>
       <section class="showcase-intro" aria-labelledby="intro-title">
         <div class="intro-text">
-          <p class="eyebrow"><span class="blue-mark"></span> Senior software engineer</p>
+          <p class="eyebrow"><span class="blue-mark"></span> Senior software engineer · Available for freelance work</p>
           <h1 id="intro-title">I make complex ideas <span>work in the real world.</span></h1>
           <p class="intro-summary">
-            I’m Sanjay—an engineer who takes products from first conversation
-            to thoughtful, dependable software. Over 8 years, I’ve built and
-            guided around 50 projects across web, mobile, and IoT.
+            I’m Sanjay—a software engineer focused on full-stack products, geospatial
+            platforms, and data-heavy applications. Over 10 years, I’ve built
+            and guided around 50 projects across web, mobile, and IoT.
           </p>
-          <a class="intro-link" href="#work">See selected work <span aria-hidden="true">↓</span></a>
+          <div class="intro-actions">
+            <a class="intro-link" href="#work">See selected work <span aria-hidden="true">↓</span></a>
+            <a class="intro-link" href="/services">Explore services <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
         <div class="portrait-frame">
           <img src="/profile.jpg" alt="Sanjay Goswami" />
@@ -159,6 +164,54 @@ const projects = [
         </div>
       </section>
 
+      <section class="services-section" id="services" aria-labelledby="services-title">
+        <div class="services-heading">
+          <div>
+            <p class="eyebrow">Ways I can help</p>
+            <h2 id="services-title">Build the product.<br />Solve the hard part<span class="blue-mark">.</span></h2>
+          </div>
+          <p>
+            I work with founders, product teams, and agencies to turn complex
+            requirements into useful, dependable software—from a focused
+            integration to a data-heavy application.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <span class="service-number">01</span>
+            <h3>Geospatial &amp; mapping platforms</h3>
+            <p>Interactive maps, parcel and asset layers, spatial search, location intelligence, and map-based data products.</p>
+            <span class="service-tools">MapLibre · Google Maps · PostGIS · GIS</span>
+          </article>
+          <article class="service-card">
+            <span class="service-number">02</span>
+            <h3>Full-stack apps &amp; dashboards</h3>
+            <p>Customer-facing products, internal tools, admin panels, and data-rich workflows built around real business needs.</p>
+            <span class="service-tools">TypeScript · React · Next.js · Node.js</span>
+          </article>
+          <article class="service-card">
+            <span class="service-number">03</span>
+            <h3>APIs &amp; data engineering</h3>
+            <p>Third-party integrations, reliable synchronization, data imports, automation, and database-backed services.</p>
+            <span class="service-tools">REST APIs · PostgreSQL · Firebase · Python</span>
+          </article>
+          <article class="service-card">
+            <span class="service-number">04</span>
+            <h3>Debugging &amp; application rescue</h3>
+            <p>Get an existing product unstuck with focused debugging, performance improvements, deployment fixes, and technical guidance.</p>
+            <span class="service-tools">Troubleshooting · Optimization · Architecture</span>
+          </article>
+        </div>
+
+        <div class="services-footer">
+          <p>Have a defined scope—or need help finding the right technical approach?</p>
+          <a class="intro-link" href="mailto:contact.sanjaygoswami60@gmail.com">
+            Tell me what you’re building <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+
       <section class="about-section" id="about" aria-labelledby="about-title">
         <p class="eyebrow">A little about how I work</p>
         <div class="about-content">
@@ -171,7 +224,7 @@ const projects = [
               the right thing—and making sure it’s dependable for the people
               who use it.
             </p>
-            <p class="skills-line">Web · Mobile · IoT · Maps · JavaScript · Python · Swift · Kotlin · Cloud</p>
+            <p class="skills-line">TypeScript · React · Next.js · Node.js · PostgreSQL · PostGIS · MapLibre · Google Maps · Python · Swift · Kotlin · Firebase</p>
             <a class="intro-link" href="mailto:contact.sanjaygoswami60@gmail.com">
               Have a project in mind? <span aria-hidden="true">↗</span>
             </a>
@@ -181,7 +234,7 @@ const projects = [
     </div>
 
     <footer class="showcase-footer">
-      <span>Sanjay Goswami · Senior Software Engineer</span>
+      <span>Sanjay Goswami · Senior Software Engineer · Available for freelance projects</span>
       <a href="#top">Back to top ↑</a>
     </footer>
   </div>
@@ -218,3 +271,146 @@ const projects = [
     card.addEventListener("focusout", stopPreview);
   });
 </script>
+
+<style>
+  .intro-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    align-items: center;
+  }
+
+  @media (max-width: 520px) {
+    .showcase-header nav {
+      gap: 0.55rem;
+      font-size: 0.66rem;
+    }
+
+    .showcase-header nav a[href="#work"] {
+      display: none;
+    }
+
+    .showcase-header nav .header-contact {
+      padding: 0.45rem 0.5rem;
+    }
+  }
+
+  .services-section {
+    padding: clamp(3.5rem, 8vw, 7rem) 0;
+    border-top: 1px solid rgba(127, 127, 127, 0.22);
+  }
+
+  .services-heading {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(260px, 0.7fr);
+    gap: 2rem;
+    align-items: end;
+    margin-bottom: 2.25rem;
+  }
+
+  .services-heading h2 {
+    margin: 0.45rem 0 0;
+    font-size: clamp(2rem, 4.5vw, 3.5rem);
+    line-height: 1.08;
+    letter-spacing: -0.045em;
+  }
+
+  .services-heading > p {
+    max-width: 34rem;
+    margin: 0 0 0.35rem;
+    color: var(--muted, #777);
+    line-height: 1.75;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .service-card {
+    min-height: 220px;
+    padding: clamp(1.25rem, 3vw, 1.75rem);
+    border: 1px solid rgba(127, 127, 127, 0.24);
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    transition: border-color 180ms ease, transform 180ms ease;
+  }
+
+  .service-card:hover {
+    border-color: var(--accent, #4385e8);
+    transform: translateY(-3px);
+  }
+
+  .service-number {
+    margin-bottom: 1.25rem;
+    color: var(--accent, #4385e8);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+  }
+
+  .service-card h3 {
+    margin: 0 0 0.65rem;
+    font-size: 1.15rem;
+    line-height: 1.3;
+  }
+
+  .service-card p {
+    margin: 0;
+    color: var(--muted, #777);
+    font-size: 0.94rem;
+    line-height: 1.7;
+  }
+
+  .service-tools {
+    margin-top: auto;
+    padding-top: 1.25rem;
+    color: var(--muted, #777);
+    font-size: 0.78rem;
+    line-height: 1.5;
+  }
+
+  .services-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(127, 127, 127, 0.22);
+  }
+
+  .services-footer p {
+    margin: 0;
+    color: var(--muted, #777);
+  }
+
+  @media (max-width: 700px) {
+    .services-heading {
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+
+    .services-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .service-card {
+      min-height: 0;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .service-card {
+      transition: none;
+    }
+
+    .service-card:hover {
+      transform: none;
+    }
+  }
+</style>
