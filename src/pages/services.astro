@@ -2,83 +2,118 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
-<BaseLayout title="Services" sideBarActiveItemID="services">
-  <div class="mx-auto max-w-5xl">
-    <header class="mb-10">
-      <p class="text-sm font-semibold uppercase tracking-widest opacity-60 mb-3">What I can help with</p>
-      <h1 class="text-4xl md:text-5xl font-bold tracking-tight mb-5">Practical engineering for complex products.</h1>
-      <p class="text-lg leading-relaxed opacity-75 max-w-3xl">
-        I’m a software engineer with 10 years of experience building web applications,
-        mapping platforms, data integrations, and business tools. I can join an existing
-        team, take ownership of a defined feature, or help turn an early idea into a working product.
-      </p>
+<BaseLayout title="Services">
+  <div class="showcase subpage services-page">
+    <header class="showcase-header">
+      <a class="wordmark" href="/">Sanjay Goswami<span>.</span></a>
+      <nav aria-label="Page navigation">
+        <a href="/#work">Selected work</a>
+        <a class="nav-active" href="/services" aria-current="page">Services</a>
+        <a href="/cv">Resume</a>
+        <a href="/#about">About</a>
+        <a class="header-contact" href="mailto:contact.sanjaygoswami60@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
+      </nav>
     </header>
 
-    <section class="grid md:grid-cols-2 gap-5 mb-12" aria-label="Services">
-      <article class="rounded-2xl border border-base-300 p-6">
-        <p class="text-sm font-semibold opacity-50 mb-3">01</p>
-        <h2 class="text-xl font-bold mb-3">Geospatial &amp; mapping applications</h2>
-        <p class="leading-relaxed opacity-75 mb-4">
-          Interactive maps, parcel and asset visualization, spatial search, location intelligence,
-          zoning overlays, and map-based data products.
-        </p>
-        <p class="text-sm opacity-60">MapLibre · Google Maps · PostGIS · ArcGIS · vector tiles</p>
-      </article>
-      <article class="rounded-2xl border border-base-300 p-6">
-        <p class="text-sm font-semibold opacity-50 mb-3">02</p>
-        <h2 class="text-xl font-bold mb-3">Full-stack applications &amp; dashboards</h2>
-        <p class="leading-relaxed opacity-75 mb-4">
-          SaaS products, internal tools, admin panels, reporting interfaces, and workflow-driven
-          applications designed around how people actually work.
-        </p>
-        <p class="text-sm opacity-60">TypeScript · React · Next.js · Node.js · PostgreSQL</p>
-      </article>
-      <article class="rounded-2xl border border-base-300 p-6">
-        <p class="text-sm font-semibold opacity-50 mb-3">03</p>
-        <h2 class="text-xl font-bold mb-3">API integrations &amp; data engineering</h2>
-        <p class="leading-relaxed opacity-75 mb-4">
-          Connect external services, synchronize records, import large datasets, automate repetitive
-          work, and build dependable data pipelines.
-        </p>
-        <p class="text-sm opacity-60">REST APIs · Airtable · Firebase · PostgreSQL · Python</p>
-      </article>
-      <article class="rounded-2xl border border-base-300 p-6">
-        <p class="text-sm font-semibold opacity-50 mb-3">04</p>
-        <h2 class="text-xl font-bold mb-3">Debugging, performance &amp; technical rescue</h2>
-        <p class="leading-relaxed opacity-75 mb-4">
-          Diagnose difficult bugs, improve slow queries and interfaces, fix integrations and deployments,
-          and provide a clear technical plan for an application that has stalled.
-        </p>
-        <p class="text-sm opacity-60">Code reviews · Troubleshooting · Optimization · Architecture</p>
-      </article>
-    </section>
+    <main>
+      <section class="subpage-hero">
+        <p class="eyebrow"><span class="blue-mark"></span> Services · Freelance engineering</p>
+        <h1>Good software starts with <span>the right problem.</span></h1>
+        <p class="hero-copy">I help founders and product teams turn complex requirements into reliable software. Bring me a product to build, a difficult feature, or an application that needs fixing.</p>
+        <div class="hero-meta"><span>10 years building software</span><span>Web · Maps · Data · Integrations</span><a href="mailto:contact.sanjaygoswami60@gmail.com?subject=Let's%20discuss%20a%20project">Tell me what you need <span aria-hidden="true">↗</span></a></div>
+      </section>
 
-    <section class="mb-12">
-      <h2 class="text-2xl font-bold mb-5">Ways to work together</h2>
-      <div class="grid md:grid-cols-3 gap-5">
-        <div>
-          <h3 class="font-semibold mb-2">Fixed-scope projects</h3>
-          <p class="leading-relaxed opacity-75">A defined feature, integration, dashboard, or mapping workflow with clear deliverables.</p>
+      <section class="service-focus" aria-labelledby="focus-title">
+        <div class="focus-copy">
+          <p class="eyebrow">01 / Specialist work</p>
+          <h2 id="focus-title">Geospatial &amp; mapping products</h2>
+          <p>Turn location data into something people can explore and use: interactive maps, parcel and asset layers, spatial search, zoning overlays, and location intelligence tools.</p>
+          <p class="tools">MapLibre · Google Maps · PostGIS · ArcGIS · Vector tiles</p>
         </div>
-        <div>
-          <h3 class="font-semibold mb-2">Ongoing engineering</h3>
-          <p class="leading-relaxed opacity-75">Part-time or full-time support for teams that need a dependable development partner.</p>
+        <div class="focus-aside">
+          <span class="aside-label">A good fit when you need</span>
+          <ul>
+            <li>Large datasets displayed smoothly on a map</li>
+            <li>Spatial search, filtering, and boundary overlays</li>
+            <li>GIS data connected to a real product workflow</li>
+          </ul>
+          <a href="/#work" class="subtle-link">See related projects <span aria-hidden="true">↗</span></a>
         </div>
-        <div>
-          <h3 class="font-semibold mb-2">Technical audit</h3>
-          <p class="leading-relaxed opacity-75">A focused review of an existing application, architecture, performance issue, or delivery risk.</p>
-        </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="rounded-2xl border border-base-300 p-6 md:p-8">
-      <p class="text-sm font-semibold uppercase tracking-widest opacity-60 mb-3">Have a project in mind?</p>
-      <h2 class="text-2xl md:text-3xl font-bold mb-3">Tell me what you’re trying to build.</h2>
-      <p class="opacity-75 leading-relaxed mb-5 max-w-2xl">
-        Share the problem, the current state, and what a useful outcome looks like.
-        I’ll respond with questions, a suggested approach, and a realistic next step.
-      </p>
-      <a class="btn btn-primary" href="mailto:contact.sanjaygoswami60@gmail.com?subject=Software%20development%20project">Discuss a project ↗</a>
-    </section>
+      <section class="other-services" aria-labelledby="other-title">
+        <div class="section-intro">
+          <p class="eyebrow">02 / More ways I can help</p>
+          <h2 id="other-title">From the interface to the infrastructure.</h2>
+        </div>
+        <div class="service-list">
+          <article class="service-row">
+            <span class="service-index">02</span>
+            <div><h3>Full-stack applications &amp; dashboards</h3><p>SaaS products, internal tools, admin panels, reporting interfaces, and workflow-driven applications.</p><span class="tools">TypeScript · React · Next.js · Node.js · PostgreSQL</span></div>
+          </article>
+          <article class="service-row">
+            <span class="service-index">03</span>
+            <div><h3>APIs, integrations &amp; data pipelines</h3><p>Connect external services, synchronize records, import large datasets, and automate repetitive work reliably.</p><span class="tools">REST APIs · Airtable · Firebase · PostgreSQL · Python</span></div>
+          </article>
+          <article class="service-row">
+            <span class="service-index">04</span>
+            <div><h3>Debugging &amp; application rescue</h3><p>Find the cause of difficult bugs, improve slow systems, fix broken deployments, and create a clear recovery plan.</p><span class="tools">Troubleshooting · Optimization · Code reviews · Architecture</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="engagement" aria-labelledby="engagement-title">
+        <p class="eyebrow">03 / How we can work together</p>
+        <h2 id="engagement-title">A clear start. A useful outcome.</h2>
+        <div class="engagement-grid">
+          <article><span>01</span><h3>Defined project</h3><p>A feature, integration, dashboard, or mapping workflow with agreed deliverables.</p></article>
+          <article><span>02</span><h3>Ongoing support</h3><p>Part-time engineering support for a team that needs a dependable development partner.</p></article>
+          <article><span>03</span><h3>Technical review</h3><p>A focused assessment of architecture, performance, bugs, or delivery risks.</p></article>
+        </div>
+      </section>
+
+      <section class="contact-panel">
+        <div><p class="eyebrow">Have something in mind?</p><h2>Let's make the next step clear.</h2><p>Tell me what you're building, where you're stuck, and what a good result would look like. I'll get back to you with useful questions and a practical next step.</p></div>
+        <a class="contact-button" href="mailto:contact.sanjaygoswami60@gmail.com?subject=Software%20development%20project">Discuss a project <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+    <footer class="showcase-footer"><span>Sanjay Goswami · Senior Software Engineer</span><a href="/">Back to selected work ↑</a></footer>
   </div>
 </BaseLayout>
+
+<style>
+  .subpage { max-width:1160px; }
+  .showcase-header nav a.nav-active { color:var(--showcase-blue); font-weight:650; }
+  .subpage-hero { padding:clamp(3.5rem,8vw,6.5rem) 0 3rem; border-bottom:1px solid var(--showcase-line); }
+  .subpage-hero h1 { max-width:850px; margin:1.1rem 0 1rem; font-size:clamp(2.8rem,6vw,5rem); line-height:1.02; letter-spacing:-.075em; font-weight:590; }
+  .subpage-hero h1 span { color:#69758a; }
+  .hero-copy { max-width:670px; margin:0; color:#586477; font-size:1.08rem; line-height:1.85; }
+  .hero-meta { display:flex; flex-wrap:wrap; align-items:center; gap:.8rem 1.5rem; margin-top:2rem; color:var(--showcase-muted); font-size:.78rem; }
+  .hero-meta span+span { padding-left:1.5rem; border-left:1px solid var(--showcase-line); }
+  .hero-meta a,.subtle-link { color:var(--showcase-blue); font-weight:650; }
+  .service-focus { display:grid; grid-template-columns:1.25fr .75fr; gap:clamp(2rem,7vw,6rem); padding:4rem 0; border-bottom:1px solid var(--showcase-line); }
+  .focus-copy h2,.section-intro h2,.engagement h2 { margin:.6rem 0 1rem; font-size:clamp(1.8rem,4vw,2.8rem); line-height:1.12; letter-spacing:-.06em; }
+  .focus-copy>p:not(.eyebrow) { max-width:650px; color:#586477; line-height:1.85; }
+  .tools { display:block; margin-top:.8rem; color:#7b8492; font-size:.75rem; line-height:1.7; }
+  .focus-aside { align-self:center; padding:1.5rem 1.6rem; background:#f1f4f9; border-left:3px solid var(--showcase-blue); }
+  .aside-label { color:#596579; font-size:.7rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
+  .focus-aside ul { display:grid; gap:.85rem; margin:1rem 0 1.2rem; padding-left:1.1rem; color:#364255; font-size:.88rem; line-height:1.6; }
+  .subtle-link { font-size:.8rem; }
+  .other-services { display:grid; grid-template-columns:.72fr 1.28fr; gap:3rem; padding:4rem 0; border-bottom:1px solid var(--showcase-line); }
+  .section-intro h2 { max-width:320px; }
+  .service-row { display:grid; grid-template-columns:2.3rem 1fr; gap:1rem; padding:1.2rem 0; border-top:1px solid var(--showcase-line); }
+  .service-index { padding-top:.2rem; color:var(--showcase-blue); font-size:.76rem; font-weight:700; }
+  .service-row h3,.engagement-grid h3 { margin:0; font-size:1.05rem; letter-spacing:-.025em; }
+  .service-row p,.engagement-grid p { margin:.45rem 0 0; color:#626d7d; font-size:.87rem; line-height:1.75; }
+  .engagement { padding:4rem 0; }
+  .engagement-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1.5rem; margin-top:1.8rem; }
+  .engagement-grid article { padding-top:1rem; border-top:1px solid var(--showcase-line); }
+  .engagement-grid article>span { display:block; margin-bottom:1rem; color:var(--showcase-blue); font-size:.75rem; font-weight:700; }
+  .contact-panel { display:flex; align-items:center; justify-content:space-between; gap:2rem; padding:2rem; background:#f1f4f9; }
+  .contact-panel h2 { margin:.5rem 0; font-size:clamp(1.6rem,3vw,2.2rem); letter-spacing:-.055em; }
+  .contact-panel p:not(.eyebrow) { max-width:610px; margin:0; color:#626d7d; font-size:.88rem; line-height:1.75; }
+  .contact-button { flex:0 0 auto; display:inline-flex; gap:.8rem; align-items:center; padding:.9rem 1.1rem; background:var(--showcase-blue); color:#fff!important; font-size:.82rem; font-weight:650; }
+  .showcase-footer { margin-top:3rem; }
+  @media(max-width:700px) { .service-focus,.other-services { grid-template-columns:1fr; gap:1.5rem; } .engagement-grid { grid-template-columns:1fr; gap:1rem; } .contact-panel { align-items:flex-start; flex-direction:column; } .hero-meta span+span { padding-left:0; border-left:0; } }
+  @media(max-width:520px) { .showcase-header { align-items:flex-start; flex-direction:column; padding:.8rem 0; gap:.8rem; } .showcase-header nav { width:100%; justify-content:space-between; gap:.45rem; font-size:.68rem; } .showcase-header nav .header-contact { display:none; } }
+</style>
