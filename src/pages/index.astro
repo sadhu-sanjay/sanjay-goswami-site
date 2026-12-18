@@ -280,6 +280,21 @@ const projects = [
     align-items: center;
   }
 
+  @media (max-width: 520px) {
+    .showcase-header nav {
+      gap: 0.55rem;
+      font-size: 0.66rem;
+    }
+
+    .showcase-header nav a[href="#work"] {
+      display: none;
+    }
+
+    .showcase-header nav .header-contact {
+      padding: 0.45rem 0.5rem;
+    }
+  }
+
   .services-section {
     padding: clamp(3.5rem, 8vw, 7rem) 0;
     border-top: 1px solid rgba(127, 127, 127, 0.22);
