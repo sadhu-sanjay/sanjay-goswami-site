@@ -2,114 +2,72 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
-<BaseLayout title="Resume" sideBarActiveItemID="cv">
-  <div class="cv-page mx-auto max-w-4xl">
-    <header class="flex flex-col md:flex-row md:items-start md:justify-between gap-5 mb-10">
-      <div>
-        <p class="text-sm font-semibold uppercase tracking-widest opacity-60 mb-3">Software engineer</p>
-        <h1 class="text-4xl md:text-5xl font-bold tracking-tight mb-3">Sanjay Goswami</h1>
-        <p class="text-lg opacity-75">Full-stack engineering · Geospatial applications · Data platforms</p>
-        <p class="text-sm opacity-65 mt-3">
-          10 years of software development experience ·
-          <a class="link" href="mailto:contact.sanjaygoswami60@gmail.com">contact.sanjaygoswami60@gmail.com</a>
-        </p>
-      </div>
-      <button id="print-cv" type="button" class="cv-print-action btn btn-primary shrink-0">Print / Save as PDF</button>
+<BaseLayout title="Resume">
+  <div class="showcase subpage resume-page">
+    <header class="showcase-header">
+      <a class="wordmark" href="/">Sanjay Goswami<span>.</span></a>
+      <nav aria-label="Page navigation">
+        <a href="/#work">Selected work</a>
+        <a href="/services">Services</a>
+        <a class="nav-active" href="/cv" aria-current="page">Resume</a>
+        <a href="/#about">About</a>
+        <a class="header-contact" href="mailto:contact.sanjaygoswami60@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
+      </nav>
     </header>
 
-    <section class="mb-10">
-      <h2 class="text-2xl font-bold mb-3">Profile</h2>
-      <p class="leading-relaxed opacity-80">
-        Software engineer with 10 years of experience taking products from requirements through
-        implementation and delivery. Experienced in full-stack web development, interactive mapping,
-        geospatial data, database-backed applications, API integrations, and cross-platform products.
-        Comfortable working directly with clients, clarifying ambiguous requirements, and owning delivery.
-      </p>
-    </section>
-
-    <section class="mb-10">
-      <h2 class="text-2xl font-bold mb-5">Selected experience</h2>
-      <div class="space-y-6">
-        <article>
-          <h3 class="text-lg font-semibold">Location intelligence &amp; mapping platforms</h3>
-          <p class="text-sm opacity-60 mb-2">Full-stack development · Google Maps · Airtable · React / Next.js</p>
-          <p class="leading-relaxed opacity-80">
-            Built a location-mapping application connecting Airtable records to Google Maps,
-            with tag-based filtering, data synchronization, and large-scale location visualization.
-          </p>
-        </article>
-        <article>
-          <h3 class="text-lg font-semibold">Land and parcel intelligence</h3>
-          <p class="text-sm opacity-60 mb-2">Independent geospatial project · Next.js · MapLibre · PostgreSQL / PostGIS · ArcGIS</p>
-          <p class="leading-relaxed opacity-80">
-            Developing a parcel-focused platform for searching land records, visualizing parcel and
-            zoning boundaries, and working with spatial datasets and vector tiles.
-          </p>
-        </article>
-        <article>
-          <h3 class="text-lg font-semibold">Parking operations dashboard — Bengaluru airport project</h3>
-          <p class="text-sm opacity-60 mb-2">Angular · Electron · Firebase · MySQL</p>
-          <p class="leading-relaxed opacity-80">
-            Worked on a desktop dashboard for airport parking operations, combining an Angular interface
-            with Electron, Firebase, and MySQL.
-          </p>
-        </article>
-        <article>
-          <h3 class="text-lg font-semibold">Security workforce marketplace</h3>
-          <p class="text-sm opacity-60 mb-2">Marketplace application · Firebase Cloud Messaging · MySQL · Python</p>
-          <p class="leading-relaxed opacity-80">
-            Developed marketplace functionality and notification workflows, including push messaging
-            and backend notification services.
-          </p>
-        </article>
-        <article>
-          <h3 class="text-lg font-semibold">iOS application development</h3>
-          <p class="text-sm opacity-60 mb-2">Version X · iOS</p>
-          <p class="leading-relaxed opacity-80">
-            Started in software development as a junior iOS developer and contributed to approximately
-            six iOS applications.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <section class="mb-10">
-      <h2 class="text-2xl font-bold mb-5">Technical skills</h2>
-      <div class="grid sm:grid-cols-2 gap-5">
+    <main>
+      <section class="resume-hero">
         <div>
-          <h3 class="font-semibold mb-2">Frontend &amp; application development</h3>
-          <p class="leading-relaxed opacity-75">TypeScript, JavaScript, React, Next.js, Astro, Angular, Swift, Kotlin, Electron</p>
+          <p class="eyebrow"><span class="blue-mark"></span> Resume · Software engineer</p>
+          <h1>Sanjay Goswami</h1>
+          <p class="resume-role">Full-stack engineering <span>·</span> Geospatial applications <span>·</span> Data platforms</p>
+          <p class="resume-contact">10 years of software development experience <span>·</span> <a href="mailto:contact.sanjaygoswami60@gmail.com">contact.sanjaygoswami60@gmail.com</a></p>
         </div>
-        <div>
-          <h3 class="font-semibold mb-2">Backend &amp; data</h3>
-          <p class="leading-relaxed opacity-75">Node.js, REST APIs, PostgreSQL, PostGIS, MySQL, Firebase, Python, data synchronization</p>
-        </div>
-        <div>
-          <h3 class="font-semibold mb-2">Geospatial &amp; visualization</h3>
-          <p class="leading-relaxed opacity-75">MapLibre GL, Google Maps, ArcGIS, GIS workflows, spatial queries, vector tiles</p>
-        </div>
-        <div>
-          <h3 class="font-semibold mb-2">Delivery</h3>
-          <p class="leading-relaxed opacity-75">Technical planning, debugging, integrations, performance optimization, client communication</p>
-        </div>
-      </div>
-    </section>
+        <button id="print-cv" type="button" class="cv-print-action">Print / Save PDF <span aria-hidden="true">↗</span></button>
+      </section>
 
-    <section class="mb-10">
-      <h2 class="text-2xl font-bold mb-3">Selected projects</h2>
-      <p class="leading-relaxed opacity-80">
-        Grain Bin AI · Meridian · Property elevation mapping · Airmaps · Airdome ·
-        Methane risk assessment · Sweden dog parks · Itne business dashboard.
-      </p>
-      <p class="text-sm opacity-60 mt-3">
-        Project descriptions and live demonstrations are available at
-        <a class="link" href="https://sanjaygoswami.web.app" target="_blank" rel="noreferrer">sanjaygoswami.web.app</a>.
-      </p>
-    </section>
+      <section class="profile-section">
+        <div class="section-label"><span>01</span> Profile</div>
+        <p>Software engineer with 10 years of experience taking products from requirements through implementation and delivery. Experienced in full-stack web development, interactive mapping, geospatial data, database-backed applications, API integrations, and cross-platform products. Comfortable working directly with clients, clarifying ambiguous requirements, and owning delivery.</p>
+      </section>
 
-    <footer class="border-t border-base-300 pt-5 text-sm opacity-65">
-      Available for freelance projects, remote contracts, and technical collaborations.
-    </footer>
+      <section class="experience-section">
+        <div class="section-heading"><div class="section-label"><span>02</span> Selected experience</div><p>Product work across maps, data, operations, and mobile.</p></div>
+        <div class="experience-list">
+          <article class="experience-item featured">
+            <div class="experience-number">01</div><div><h3>Location intelligence &amp; mapping platforms</h3><p class="experience-meta">Full-stack development · Google Maps · Airtable · React / Next.js</p><p>Built a location-mapping application connecting Airtable records to Google Maps, with tag-based filtering, data synchronization, and large-scale location visualization.</p></div>
+          </article>
+          <article class="experience-item">
+            <div class="experience-number">02</div><div><h3>Land and parcel intelligence</h3><p class="experience-meta">Independent geospatial project · Next.js · MapLibre · PostgreSQL / PostGIS · ArcGIS</p><p>Developing a parcel-focused platform for searching land records, visualizing parcel and zoning boundaries, and working with spatial datasets and vector tiles.</p></div>
+          </article>
+          <article class="experience-item">
+            <div class="experience-number">03</div><div><h3>Parking operations dashboard — Bengaluru airport project</h3><p class="experience-meta">Angular · Electron · Firebase · MySQL</p><p>Worked on a desktop dashboard for airport parking operations, combining an Angular interface with Electron, Firebase, and MySQL.</p></div>
+          </article>
+          <article class="experience-item">
+            <div class="experience-number">04</div><div><h3>Security workforce marketplace</h3><p class="experience-meta">Firebase Cloud Messaging · MySQL · Python</p><p>Developed marketplace functionality and notification workflows, including push messaging and backend notification services.</p></div>
+          </article>
+          <article class="experience-item">
+            <div class="experience-number">05</div><div><h3>iOS application development</h3><p class="experience-meta">Version X · iOS</p><p>Started in software development as a junior iOS developer and contributed to approximately six iOS applications.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="skills-section">
+        <div class="section-label"><span>03</span> Technical toolkit</div>
+        <div class="skills-grid">
+          <article><h3>Frontend &amp; applications</h3><p>TypeScript, JavaScript, React, Next.js, Astro, Angular, Swift, Kotlin, Electron</p></article>
+          <article><h3>Backend &amp; data</h3><p>Node.js, REST APIs, PostgreSQL, PostGIS, MySQL, Firebase, Python, data synchronization</p></article>
+          <article><h3>Geospatial &amp; visualization</h3><p>MapLibre GL, Google Maps, ArcGIS, GIS workflows, spatial queries, vector tiles</p></article>
+          <article><h3>Product delivery</h3><p>Technical planning, debugging, integrations, performance optimization, client communication</p></article>
+        </div>
+      </section>
+
+      <section class="resume-projects">
+        <div><div class="section-label"><span>04</span> Selected projects</div><p>Grain Bin AI · Meridian · Property elevation mapping · Airmaps · Airdome · Methane risk assessment · Sweden dog parks · Itne business dashboard.</p></div>
+        <a href="/#work">Explore project work <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+    <footer class="showcase-footer"><span>Available for freelance projects, remote contracts, and technical collaborations.</span><a href="/">Back to selected work ↑</a></footer>
   </div>
 </BaseLayout>
 
@@ -117,42 +75,49 @@ import BaseLayout from "../layouts/BaseLayout.astro";
   document.getElementById("print-cv")?.addEventListener("click", () => window.print());
 </script>
 
-<style is:global>
-  @page {
-    margin: 16mm;
-  }
-
+<style>
+  .subpage { max-width:1160px; }
+  .showcase-header nav a.nav-active { color:var(--showcase-blue); font-weight:650; }
+  .resume-hero { display:flex; align-items:flex-start; justify-content:space-between; gap:2rem; padding:clamp(3.5rem,7vw,5.5rem) 0 2.5rem; border-bottom:1px solid var(--showcase-line); }
+  .resume-hero h1 { margin:1rem 0 .5rem; font-size:clamp(3rem,7vw,5.3rem); line-height:1; letter-spacing:-.08em; font-weight:620; }
+  .resume-role { margin:0; color:#566174; font-size:1.08rem; line-height:1.7; }
+  .resume-role span,.resume-contact span { color:#a2aab6; }
+  .resume-contact { margin:1rem 0 0; color:#7b8492; font-size:.8rem; }
+  .resume-contact a { color:var(--showcase-blue); text-decoration:underline; text-underline-offset:3px; }
+  .cv-print-action { flex:0 0 auto; margin-top:.3rem; padding:.8rem 1rem; border:1px solid #b9c6d9; background:#fff; color:var(--showcase-ink); font:inherit; font-size:.78rem; font-weight:650; cursor:pointer; }
+  .cv-print-action:hover { border-color:var(--showcase-blue); color:var(--showcase-blue); }
+  .profile-section { display:grid; grid-template-columns:220px 1fr; gap:2rem; padding:2.5rem 0; border-bottom:1px solid var(--showcase-line); }
+  .section-label { color:var(--showcase-ink); font-size:1rem; font-weight:700; letter-spacing:-.025em; }
+  .section-label span { display:inline-block; margin-right:.7rem; color:var(--showcase-blue); font-size:.75rem; font-variant-numeric:tabular-nums; }
+  .profile-section>p { max-width:760px; margin:0; color:#566174; font-size:.94rem; line-height:1.9; }
+  .experience-section { padding:2.8rem 0; border-bottom:1px solid var(--showcase-line); }
+  .section-heading { display:flex; justify-content:space-between; align-items:baseline; gap:1rem; margin-bottom:1.3rem; }
+  .section-heading>p { margin:0; color:#7b8492; font-size:.78rem; }
+  .experience-item { display:grid; grid-template-columns:2.3rem 1fr; gap:1rem; padding:1.2rem 0; border-top:1px solid var(--showcase-line); }
+  .experience-number { color:#8a94a3; font-size:.75rem; font-variant-numeric:tabular-nums; }
+  .experience-item h3 { margin:0; font-size:1.08rem; letter-spacing:-.025em; }
+  .experience-meta { margin:.35rem 0 .55rem!important; color:#7b8492!important; font-size:.75rem!important; }
+  .experience-item p:last-child { max-width:790px; margin:0; color:#566174; font-size:.87rem; line-height:1.75; }
+  .experience-item.featured { padding:1.4rem; background:#f1f4f9; border-top:0; }
+  .experience-item.featured .experience-number { color:var(--showcase-blue); font-weight:700; }
+  .skills-section { display:grid; grid-template-columns:220px 1fr; gap:2rem; padding:2.8rem 0; border-bottom:1px solid var(--showcase-line); }
+  .skills-grid { display:grid; grid-template-columns:1fr 1fr; gap:1.5rem 2rem; }
+  .skills-grid h3 { margin:0 0 .4rem; font-size:.88rem; }
+  .skills-grid p { margin:0; color:#667184; font-size:.82rem; line-height:1.75; }
+  .resume-projects { display:grid; grid-template-columns:220px 1fr auto; align-items:start; gap:2rem; padding:2.5rem 0; }
+  .resume-projects p { margin:0; color:#566174; font-size:.86rem; line-height:1.8; }
+  .resume-projects>a { color:var(--showcase-blue); font-size:.8rem; font-weight:650; white-space:nowrap; }
+  .showcase-footer { margin-top:1rem; }
+  @media(max-width:700px) { .profile-section,.skills-section { grid-template-columns:1fr; gap:1rem; } .resume-projects { grid-template-columns:1fr; gap:.8rem; } .section-heading { align-items:flex-start; flex-direction:column; } }
+  @media(max-width:520px) { .showcase-header { align-items:flex-start; flex-direction:column; padding:.8rem 0; gap:.8rem; } .showcase-header nav { width:100%; justify-content:space-between; gap:.45rem; font-size:.68rem; } .showcase-header nav .header-contact { display:none; } .resume-hero { flex-direction:column; } .skills-grid { grid-template-columns:1fr; } }
   @media print {
-    body {
-      background: #fff !important;
-      color: #111 !important;
-    }
-
-    .cv-print-action,
-    .drawer-side,
-    .navbar,
-    .sidebar {
-      display: none !important;
-    }
-
-    .drawer-content {
-      margin: 0 !important;
-      padding: 0 !important;
-    }
-
-    .cv-page {
-      max-width: none !important;
-      padding: 0 !important;
-    }
-
-    .cv-page section,
-    .cv-page article {
-      break-inside: avoid;
-    }
-
-    a {
-      color: #111 !important;
-      text-decoration: none !important;
-    }
+    @page { margin:16mm; }
+    body { background:#fff!important; color:#111!important; }
+    .showcase-header,.cv-print-action,.showcase-footer { display:none!important; }
+    .showcase { max-width:none!important; }
+    .resume-hero { padding-top:0; }
+    .experience-item,.skills-grid article,.profile-section { break-inside:avoid; }
+    .resume-projects>a { display:none; }
+    a { color:#111!important; text-decoration:none!important; }
   }
 </style>
